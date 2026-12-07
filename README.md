@@ -12,6 +12,15 @@ the official page it rests on, with a verbatim quote from that page and the date
   https://gentlyyonder.com/data/travel-rules-v1.json (all rules) and
   https://gentlyyonder.com/data/travel-rules-v1-jp.json (Japan)
 
+## Versions
+
+- 1.1.0 (7 December 2026): optional `jurisdiction.locality` (the city, ward, town or prefecture that sets the rule)
+  and `jurisdiction.within` (the larger localities it sits in, nearest first). Files valid under 1.0 stay valid.
+- 1.0.0 (7 December 2026): first release.
+
+The Gently Yonder Japan Rules API serves one rules file per place in Japan in this format:
+https://gentlyyonder.com/api/v1/jp/index.json
+
 ## Principles
 
 1. A rule rests on an official source: a government, a public authority or the operator of the service.

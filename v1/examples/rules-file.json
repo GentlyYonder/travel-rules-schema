@@ -13,7 +13,11 @@
       "id": "jp.niseko.accommodation-tax",
       "jurisdiction": {
         "name": "Japan",
-        "country": "JP"
+        "country": "JP",
+        "locality": "Niseko",
+        "within": [
+          "Hokkaido"
+        ]
       },
       "topic": "tax",
       "statement": "Niseko Town's accommodation tax, in force since 1 November 2024, is a tiered fixed amount from ¥100 to ¥2,000 per person per night by room price; for stays from 1 November 2026 it becomes 3% of the room price in total, the town collecting Hokkaido's share within it (ministerial consent 27 March 2026).",
@@ -49,7 +53,8 @@
       "id": "jp.tokyo.str-cap",
       "jurisdiction": {
         "name": "Japan",
-        "country": "JP"
+        "country": "JP",
+        "locality": "Tokyo"
       },
       "topic": "str",
       "statement": "Under Japan's national Private Lodging Business Act, which applies in Tokyo, a home may be let as private lodging for at most 180 nights a year.",
